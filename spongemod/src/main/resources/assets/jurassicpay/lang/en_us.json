@@ -1,0 +1,9 @@
+{
+  "key.category.jurassicpay.main": "spongemod",
+  "key.jurassicpay.open_settings": "Open spongemod Dashboard",
+  "key.jurassicpay.toggle_profit": "Start / Pause Sponge Profit",
+  "key.jurassicpay.reset_profit": "Reset Sponge Profit",
+  "key.jurassicpay.win": "Jellyfish Streak +1",
+  "key.jurassicpay.lose": "Reset Jellyfish Streak",
+  "key.jurassicpay.edit_hud": "Edit HUD Layout"
+}
